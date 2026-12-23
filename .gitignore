@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local data, builds and test artifacts
+build/
+data/
+runtime/
+dist/
+*.log
+.env
+.env.*
+config.json
+*.db
+
+# Local tooling
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Third-party binaries and archives are not stored in git:
+# claude.exe is fetched with tools/fetch_claude.py, ready ZIPs live in Releases.
+claude/claude.exe
+*.exe
+*.zip
