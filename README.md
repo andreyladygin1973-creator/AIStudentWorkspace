@@ -4,6 +4,8 @@
 
 Программа работает локально на компьютере ученика. Наружу уходят только запросы к Vopros API (`https://api.vopros-ii.ru`) и на страницу оплаты Platega при пополнении баланса.
 
+**Проект курса:** [zero.vopros-ii.ru](https://zero.vopros-ii.ru/) — бесплатный курс «Claude Code + DeepSeek»: 17 уроков от первого вопроса до своего Telegram-бота.
+
 **Версия:** 1.3.0 · **Платформа:** Windows 10/11 x64 · **Готовый архив:** [AIStudentWorkspace-1.3.0.zip](https://github.com/andreyladygin1973-creator/AIStudentWorkspace/releases/download/v1.3.0/AIStudentWorkspace-1.3.0.zip) (≈169 МБ)
 
 [Все релизы](https://github.com/andreyladygin1973-creator/AIStudentWorkspace/releases) · [Подробное руководство пользователя](README.txt)
